@@ -1,0 +1,6 @@
+"S.T.A.L.K.E.R. the Local Project"
+{
+    "base" "helix"
+    "title" "S.T.A.L.K.E.R. the Local Project"
+    "menusystem" "1"
+}

@@ -1,0 +1,1 @@
+-- Character metatable extensions go here.
